@@ -1,0 +1,49 @@
+### 2️⃣ 8주 커리큘럼
+
+#### **Week 1: LangChain 기초 & 환경 설정**
+- 환경 설정 및 Ollama 연동 확인
+- LangChain 개념과 구조 이해
+- 첫 번째 LLM 호출 (Basic Chain)
+- **실습:** "Hello LangChain" - 간단한 Q&A 봇
+
+#### **Week 2: Prompt Engineering**
+- PromptTemplate 사용법
+- ChatPromptTemplate & Message Types
+- Few-shot Learning
+- **실습:** 고객 응대 템플릿 만들기
+
+#### **Week 3: Chain의 이해**
+- Sequential Chain
+- Router Chain
+- Multi-chain 패턴
+- **실습:** 다단계 업무 자동화 시나리오
+
+#### **Week 4: Memory & Conversation**
+- 대화 메모리 관리
+- ConversationBufferMemory
+- ConversationSummaryMemory
+- **실습:** 컨텍스트 유지 챗봇
+
+#### **Week 5: RAG 기초 (Document Loading & Splitting)**
+- Document Loader 종류
+- Text Splitter 전략
+- 메타데이터 관리
+- **실습:** 사내 문서 로드 시스템
+
+#### **Week 6: RAG 심화 (Embedding & Vector Store)**
+- Embedding 개념
+- Ollama Embeddings 사용
+- Chroma DB 구축
+- **실습:** 회사 지식베이스 구축
+
+#### **Week 7: Retriever & Advanced RAG**
+- 다양한 Retriever 패턴
+- Hybrid Search
+- Re-ranking 기법
+- **실습:** 정확도 높은 문서 검색 시스템
+
+#### **Week 8: Agent & Tools**
+- Agent 개념과 활용
+- Custom Tools 만들기
+- 실전 프로젝트 통합
+- **실습:** 사내 업무 자동화 Agent

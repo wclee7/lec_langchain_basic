@@ -1,0 +1,59 @@
+# === Python Standard ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# === Environments ===
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+# 현재 프로젝트의 가상환경 폴더
+llm_env/
+
+# === Project Specific (Company Docs & Sensitive Data) ===
+# 사용자 요청: 회사 문서 폴더 제외
+/sample_doc/
+# 현재 구조에 존재하는 회사 문서 폴더
+#/company_docs/
+# 민감한 데이터 파일 (직원 정보 등)
+#employees.csv
+# 회사 관련 문서 (PDF, PPTX, TXT)
+조직도_및_복지.pdf
+조직도_및_복지.pptx
+조직도_및_복지.txt
+# 기타 문서 파일들
+# *.pdf
+# *.csv
+# *.xlsx
+
+changeHistory.txt
+
+# === IDE & OS ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
